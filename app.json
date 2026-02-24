@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "CrossPlatformGoogleAuth",
+    "slug": "cross-platform-google-auth",
+    "platforms": ["ios", "android", "web"],
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "48.0.0",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "bundleIdentifier": "com.yourcompany.crossplatformauth",
+      "config": {
+        "googleSignIn": {
+          "reservedClientId": "YOUR_IOS_REVERSED_CLIENT_ID"
+        }
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.crossplatformauth",
+      "config": {
+        "googleSignIn": {
+          "certificateHash": "YOUR_ANDROID_SHA1_HASH"
+        }
+      }
+    },
+    "web": {
+      "config": {
+        "firebase": {
+          "apiKey": "AIzaSyDoUcJ6IMznXFbUIaLgaiogXwxJUtSbMF8",
+          "authDomain": "fitness-a3cae.firebaseapp.com",
+          "projectId": "fitness-a3cae",
+          "storageBucket": "fitness-a3cae.firebasestorage.app",
+          "messagingSenderId": "893080989536",
+          "appId": "1:893080989536:web:559e46308c5a48b638b805"
+        }
+      }
+    }
+  }
+}
